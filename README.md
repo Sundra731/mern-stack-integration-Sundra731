@@ -109,7 +109,7 @@ mern-stack-integration/
 
 ---
 
-## 📦 Prerequisites
+## Prerequisites
 
 Before running this application, make sure you have:
 
@@ -125,7 +125,7 @@ Before running this application, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Sundra731/mern-stack-integration-Sundra731
 cd mern-stack-integration
 ```
 
